@@ -1,0 +1,10 @@
+services:
+  evaluator:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: llm-code-evaluation-playground:latest
+    working_dir: /app
+    volumes:
+      - ./output:/app/output
+    command: ["https://github.com/octocat/Hello-World"]
